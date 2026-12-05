@@ -1,4 +1,4 @@
-# Welcome 🤝!
+# Welcome 👋!
 [![GitHub followers](https://img.shields.io/github/followers/saians07?label=Follow&style=social)](https://github.com/saians07)
 
 ## 🙂 About Me!
